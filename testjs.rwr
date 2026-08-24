@@ -1,0 +1,9 @@
+%rewrite test {
+  Main [Statement+] = ‛«Statement»’
+  Statement_value [_val id _eq i] = ‛\nlet «id» = «i»;’
+  Statement_print [_print e] = ‛\nconsole.log («e»);’
+  Expr_sum [_sum lp id1 _comma id2 rp] = ‛(«id1» + «id2»)’
+  id [head tail*] = ‛«head»«tail»’
+  idtail [alnum] = ‛«alnum»’
+  int [d+] = ‛«d»’
+}
