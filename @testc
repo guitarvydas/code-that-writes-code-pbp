@@ -1,1 +1,11 @@
-# empty
+echo
+echo '*** input SCN source code (ex.ex) ***'
+cat ex.ex
+echo
+echo '***' generated JS is in "${TARGET}.${DEST_EXTENSION}" '***'
+cat "${TARGET}.${DEST_EXTENSION}"
+echo
+echo
+echo '***' run '***'
+node "${TARGET}.${DEST_EXTENSION}"
+
